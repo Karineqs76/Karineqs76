@@ -1,16 +1,57 @@
-## Hi there 👋
+<h1 align="center">Karine Queiroz 👩‍💻</h1>
 
-<!--
-**Karineqs76/Karineqs76** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+QA focada em qualidade de software, estratégia de testes e melhoria contínua
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+Testes Manuais • Estratégia de Testes • Testes de API • Automação
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Sobre mim
+
+Sou QA com foco em qualidade de software e estruturação de processos de teste.
+
+Tenho experiência criando cenários de teste, documentações, validação de funcionalidades e análise de comportamento de aplicações.
+
+Atualmente estou aprofundando meus estudos em:
+
+Testes de API  
+Automação com Playwright  
+Testes em ambientes Cloud  
+
+---
+
+## Projeto em destaque
+
+| Projeto | Descrição |
+|--------|--------|
+| [qa-usability-case](https://github.com/Karineqs76/ux-case-volunteer-communication) | Análise de usabilidade e qualidade de uma funcionalidade real, incluindo identificação de problemas, cenários de teste e sugestões de melhoria |
+
+---
+
+## Tecnologias e ferramentas
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/Testes-Manuais-blue?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Testes-API-orange?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Automação-Playwright-green?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Gestão-Azure%20DevOps-purple?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Estudos-Cloud-yellow?style=for-the-badge"/>
+
+</p>
+
+---
+
+## Conecte-se comigo
+
+<p align="center">
+
+<a href="https://linkedin.com/in/karine-queiroz76/">
+<img src="https://img.shields.io/badge/LinkedIn-Conectar-blue?style=for-the-badge&logo=linkedin"/>
+</a>
+
+</p>
