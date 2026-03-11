@@ -24,13 +24,12 @@ Testes em ambientes Cloud
 
 ---
 
-## Projeto em destaque
+## Projetos em destaque
 
 | Projeto | Descrição |
 |--------|--------|
+| [lacrei-qa-challenge](https://github.com/Karineqs76/lacrei-qa-challenge) | Projeto completo de Quality Assurance com testes funcionais, acessibilidade, performance, responsividade e automação end-to-end utilizando Cypress, Cucumber e CI/CD com GitHub Actions |
 | [qa-usability-case](https://github.com/Karineqs76/ux-case-volunteer-communication) | Análise de usabilidade e qualidade de uma funcionalidade real, incluindo identificação de problemas, cenários de teste e sugestões de melhoria |
-
----
 
 ## Tecnologias e ferramentas
 
